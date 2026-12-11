@@ -1,556 +1,2149 @@
 <!DOCTYPE html>
-<html lang="en-US" role="main">
-
+<html lang="en">
 <head>
-  <title>Official Kufri Horse Ride | Best Rates & Safe Rides to Mahasu Peak</title>
   <meta charset="UTF-8">
-  <meta name="description"
-    content="Book your Kufri horse ride online today! Experience the thrill of riding to Mahasu Peak with trained guides. Affordable packages, instant confirmation, and 100% safe for families.">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="assets/css/main.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kufri Horse Ride | Official Mahasu Peak Guided Horse &amp; Pony Rides</title>
+  <meta name="description" content="Book authentic, transparent guided horse and pony rides from Main Bazar Kufri to Mahasu Peak (2,720m). Open 24 Hours. Call or WhatsApp +91 8219428711.">
 
-  <script type="application/ld+json">
+  <!-- W3.CSS Framework -->
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 
-      {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Vikas Lazarus",
-      "image": "https://www.canva.com/create/logos/",
-      "jobTitle": "Web Developer",
-      "address": {
-        "@type": "PostalAddress",
-          "addressLocality": "Shimla",
-          "addressRegion": "HP",
-          "addressCountry": "IN"
-      }
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 
-      ,
-      "url": "kufri-horse-ride.github.io"
-    }
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    </script>
   <style>
-    .w3-content {
-      max-width: 1100px;
+    /* ==========================================================================
+       1. DESIGN TOKENS, SPACING SCALE & COLOR PALETTE
+       ========================================================================== */
+    :root {
+      /* Spacing Scale */
+      --space-xs: 8px;
+      --space-sm: 16px;
+      --space-md: 24px;
+      --space-lg: 40px;
+      --space-xl: 64px;
+      --space-2xl: 88px;
+
+      /* Responsive Gutters & Rhythm */
+      --container-max: 1200px;
+      --gutter-x: 16px;
+      --section-py: 56px;
+      --card-pad: 24px;
+      --grid-gap: 24px;
+
+      /* Alpine Color Palette */
+      --pine-dark: #1B4332;
+      --pine-deeper: #122E22;
+      --forest-accent: #2D6A4F;
+      --gold-warm: #D97706;
+      --gold-hover: #B45309;
+      --gold-soft: #FEF3C7;
+      --gold-tint: #FFFBEB;
+      --snow-surface: #F8FAFC;
+      --card-white: #FFFFFF;
+      --text-slate: #1E293B;
+      --text-muted: #475569;
+      --border-subtle: #E2E8F0;
+      --shadow-soft: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+      --shadow-elevated: 0 20px 35px -10px rgba(27, 67, 50, 0.14);
     }
 
-    a {
+    @media (min-width: 768px) {
+      :root {
+        --gutter-x: 24px;
+        --section-py: 68px;
+        --card-pad: 26px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      :root {
+        --gutter-x: 32px;
+        --section-py: 80px;
+        --card-pad: 28px;
+      }
+    }
+
+    /* ==========================================================================
+       2. BASE RESET & TYPOGRAPHY
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-slate);
+      background-color: var(--snow-surface);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Reserve bottom space for mobile sticky bar on screens <= 992px */
+    @media (max-width: 992px) {
+      body {
+        padding-bottom: 76px;
+      }
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+      margin-top: 0;
+      color: var(--pine-dark);
+    }
+
+    p {
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* ==========================================================================
+       3. LAYOUT CONTAINERS, SECTIONS & RESPONSIVE GRIDS
+       ========================================================================== */
+    .site-container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: var(--gutter-x);
+      padding-right: var(--gutter-x);
+    }
+
+    .site-section {
+      padding-top: var(--section-py);
+      padding-bottom: var(--section-py);
+    }
+
+    .section-bg-white {
+      background-color: var(--card-white);
+    }
+
+    .section-bg-snow {
+      background-color: var(--snow-surface);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-bg-pine {
+      background-color: var(--pine-dark);
+      color: #FFFFFF;
+    }
+
+    .section-header {
+      max-width: 740px;
+      margin: 0 auto 40px auto;
+      text-align: center;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gold-warm);
+      margin-bottom: var(--space-xs);
+    }
+
+    .section-title {
+      font-size: clamp(1.85rem, 3.4vw, 2.65rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .section-subtitle {
+      font-size: 16px;
+      color: var(--text-muted);
+      margin-bottom: 0;
+      line-height: 1.65;
+    }
+
+    /* Equal-Height Responsive CSS Grids with Uniform 24px Gap */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--grid-gap);
+    }
+
+    @media (min-width: 640px) {
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--grid-gap);
+    }
+
+    @media (min-width: 768px) {
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .grid-2-asymmetric {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    @media (min-width: 1024px) {
+      .grid-2-asymmetric {
+        grid-template-columns: 5fr 7fr;
+      }
+    }
+
+    .grid-2-equal {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 1024px) {
+      .grid-2-equal {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* ==========================================================================
+       4. STICKY NAVIGATION BAR & MOBILE DRAWER
+       ========================================================================== */
+    .site-navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(27, 67, 50, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 12px 0;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
       text-decoration: none;
+      color: #FFFFFF;
+      min-height: 48px;
+    }
+
+    .brand-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background-color: var(--gold-warm);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: #FFFFFF;
+      display: block;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #FCD34D;
+      display: block;
+    }
+
+    .desktop-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .desktop-nav-links a {
+      color: rgba(255, 255, 255, 0.92);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 500;
+      padding: 8px 2px;
+      transition: color 0.2s ease;
+    }
+
+    .desktop-nav-links a:hover {
+      color: #FCD34D;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mobile-menu-toggle {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      font-size: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      background-color: var(--pine-deeper);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      margin-top: 12px;
+      padding: 12px 0 8px 0;
+    }
+
+    .mobile-drawer a {
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 12px var(--gutter-x);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 15px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .mobile-drawer a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-drawer a:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #FCD34D;
+    }
+
+    /* ==========================================================================
+       5. BUTTONS & TOUCH-FRIENDLY CONTROLS (MIN-HEIGHT 48PX)
+       ========================================================================== */
+    .btn-primary-gold,
+    .btn-primary-pine,
+    .btn-secondary-light,
+    .btn-whatsapp {
+      min-height: 48px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      border: 2px solid transparent;
+      line-height: 1.2;
+    }
+
+    .btn-primary-gold {
+      background-color: var(--gold-warm);
+      border-color: var(--gold-warm);
+      color: #FFFFFF;
+    }
+
+    .btn-primary-gold:hover {
+      background-color: var(--gold-hover);
+      border-color: var(--gold-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(217, 119, 6, 0.28);
+    }
+
+    .btn-primary-pine {
+      background-color: var(--pine-dark);
+      border-color: var(--pine-dark);
+      color: #FFFFFF;
+    }
+
+    .btn-primary-pine:hover {
+      background-color: var(--forest-accent);
+      border-color: var(--forest-accent);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary-light {
+      background-color: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.8);
+      color: #FFFFFF;
+      backdrop-filter: blur(4px);
+    }
+
+    .btn-secondary-light:hover {
+      background-color: #FFFFFF;
+      color: var(--pine-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background-color: #16A34A;
+      border-color: #16A34A;
+      color: #FFFFFF;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #15803D;
+      border-color: #15803D;
+      transform: translateY(-2px);
+    }
+
+    .btn-nav-compact {
+      min-height: 44px;
+      padding: 8px 16px;
+      font-size: 14px;
+    }
+
+    /* ==========================================================================
+       6. HERO SECTION & QUICK TRUST STRIP
+       ========================================================================== */
+    .hero-wrapper {
+      position: relative;
+      margin-top: 72px;
+      padding: 64px 0;
+      background-color: var(--pine-deeper);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-wrapper {
+        padding: 96px 0;
+        min-height: 82vh;
+      }
+    }
+
+    .hero-bg-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+      z-index: 1;
+    }
+
+    .hero-gradient-mask {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        135deg,
+        rgba(18, 46, 34, 0.92) 0%,
+        rgba(27, 67, 50, 0.82) 55%,
+        rgba(18, 46, 34, 0.65) 100%
+      );
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 3;
+      max-width: 780px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .hero-badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(252, 211, 77, 0.45);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 500;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-title {
+      font-size: clamp(2.15rem, 4.8vw, 3.75rem);
+      font-weight: 800;
+      line-height: 1.14;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+    }
+
+    .hero-title span {
+      color: #FCD34D;
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.7vw, 1.2rem);
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 28px;
+      max-width: 660px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    @media (min-width: 640px) {
+      .hero-cta-group {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+    }
+
+    .hero-trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 640px;
+    }
+
+    @media (min-width: 640px) {
+      .hero-trust-strip {
+        gap: 16px;
+      }
+    }
+
+    .trust-stat-box {
+      background: rgba(18, 46, 34, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-left: 3px solid var(--gold-warm);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .trust-stat-value {
+      font-size: clamp(1rem, 2.2vw, 1.35rem);
+      font-weight: 700;
+      color: #FCD34D;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .trust-stat-label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.88);
+      line-height: 1.3;
+    }
+
+    /* ==========================================================================
+       7. STANDARDIZED CARDS & PRICING COMPONENTS
+       ========================================================================== */
+    .surface-card {
+      background-color: var(--card-white);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: var(--card-pad);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .surface-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .card-icon-box {
+      width: 54px;
+      height: 54px;
+      border-radius: 12px;
+      background-color: var(--gold-tint);
+      border: 1px solid var(--gold-soft);
+      color: var(--gold-warm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      margin-bottom: var(--space-sm);
+      flex-shrink: 0;
+    }
+
+    .card-heading {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 10px;
+      color: var(--pine-dark);
+    }
+
+    .card-body-text {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+
+    /* Pricing Specific Cards */
+    .pricing-card {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .pricing-card-featured {
+      border: 2px solid var(--gold-warm);
+    }
+
+    .pricing-ribbon {
+      padding: 8px 16px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .ribbon-gold {
+      background-color: var(--gold-warm);
+      color: #FFFFFF;
+    }
+
+    .ribbon-pine {
+      background-color: var(--pine-dark);
+      color: #FFFFFF;
+    }
+
+    .ribbon-forest {
+      background-color: var(--forest-accent);
+      color: #FFFFFF;
+    }
+
+    .pricing-body {
+      padding: var(--card-pad);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 20px;
+    }
+
+    .price-pill {
+      background-color: var(--snow-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+
+    .price-figure {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--pine-dark);
+      line-height: 1.1;
+    }
+
+    .price-unit {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .checklist {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14.5px;
+      color: var(--text-slate);
+      line-height: 1.45;
+    }
+
+    .checklist li i {
+      color: var(--forest-accent);
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    /* No Points Scam Banner */
+    .guarantee-banner {
+      background: linear-gradient(135deg, var(--pine-dark) 0%, var(--pine-deeper) 100%);
+      border: 2px solid var(--gold-warm);
+      border-radius: 16px;
+      padding: var(--card-pad);
+      margin-bottom: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      color: #FFFFFF;
+      box-shadow: var(--shadow-elevated);
+    }
+
+    @media (min-width: 768px) {
+      .guarantee-banner {
+        flex-direction: row;
+        align-items: center;
+        gap: 24px;
+      }
+    }
+
+    .guarantee-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      background-color: var(--gold-warm);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       8. INTERACTIVE FARE ESTIMATOR & FORM CONTROLS
+       ========================================================================== */
+    .estimator-panel {
+      margin-top: 32px;
+      background-color: var(--card-white);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: var(--card-pad);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .estimator-inputs-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .estimator-inputs-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-label {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-slate);
+    }
+
+    .form-control {
+      min-height: 48px;
+      padding: 10px 14px;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 15px;
+      color: var(--text-slate);
+      background-color: #FFFFFF;
+      width: 100%;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--forest-accent);
+      box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.15);
+    }
+
+    textarea.form-control {
+      min-height: 84px;
+      resize: vertical;
+    }
+
+    .estimator-result-bar {
+      margin-top: 20px;
+      padding: 16px 20px;
+      background-color: var(--gold-tint);
+      border: 1px solid #FDE68A;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .estimator-result-bar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    /* ==========================================================================
+       9. GALLERY & LIGHTBOX
+       ========================================================================== */
+    .gallery-card {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background-color: var(--pine-dark);
+      border: 1px solid var(--border-subtle);
+      cursor: pointer;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 16px 14px 16px;
+      background: linear-gradient(to top, rgba(18, 46, 34, 0.92), transparent);
+      color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       10. ACCORDION & ROUTE TIMELINE
+       ========================================================================== */
+    .accordion-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .accordion-item {
+      background-color: var(--card-white);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      min-height: 52px;
+      padding: 14px 18px;
+      background: #FFFFFF;
+      border: none;
+      text-align: left;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--pine-dark);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .accordion-trigger:hover {
+      background-color: var(--snow-surface);
+    }
+
+    .accordion-content {
+      padding: 0 18px 16px 18px;
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 12px;
+    }
+
+    .step-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: var(--pine-dark);
+      color: #FCD34D;
+      border: 2px solid var(--gold-warm);
+      font-weight: 700;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       11. GOOGLE REVIEWS CARDS (ON PINE BACKGROUND)
+       ========================================================================== */
+    .review-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: var(--card-pad);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      height: 100%;
+    }
+
+    .reviewer-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background-color: var(--gold-warm);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       12. BOOKING FORM & LOCATION MAP
+       ========================================================================== */
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .form-row-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .form-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--text-slate);
+    }
+
+    .contact-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: var(--gold-tint);
+      color: var(--gold-warm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 260px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      margin-top: 20px;
+    }
+
+    /* ==========================================================================
+       13. FOOTER & MOBILE STICKY BOTTOM ACTION BAR
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--pine-deeper);
+      color: rgba(255, 255, 255, 0.85);
+      border-top: 3px solid var(--gold-warm);
+      padding: 56px 0 32px 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 2fr 1fr 1.5fr;
+      }
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.82);
+      text-decoration: none;
+      font-size: 14.5px;
+    }
+
+    .footer-links a:hover {
+      color: #FCD34D;
+    }
+
+    .mobile-bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      background-color: var(--pine-deeper);
+      border-top: 1px solid rgba(252, 211, 77, 0.35);
+      padding: 10px 16px;
+      box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .mobile-bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      max-width: 560px;
+      margin: 0 auto;
     }
   </style>
 </head>
+<body>
 
-<body style="background-color: #ffffff;">
-  <!--nav on small devices-->
+  <!-- Reliable Inline SVG Fallback Generator (Guarantees 100% image visibility on all networks) -->
+  <script>
+    function applyTrailFallback(imgElement, titleText) {
+      imgElement.onerror = null;
+      const label = titleText || 'Kufri Horse Ride • Mahasu Peak (2,720m)';
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1B4332"/>
+            <stop offset="100%" stop-color="#2D6A4F"/>
+          </linearGradient>
+        </defs>
+        <rect width="800" height="600" fill="url(#sky)"/>
+        <polygon points="0,600 220,250 450,600" fill="#143326"/>
+        <polygon points="270,600 540,190 800,600" fill="#10291F"/>
+        <polygon points="540,190 475,288 522,276 556,302 606,286" fill="#F8FAFC"/>
+        <circle cx="660" cy="120" r="36" fill="#D97706"/>
+        <text x="50%" y="83%" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="bold">${label}</text>
+        <text x="50%" y="89%" text-anchor="middle" fill="#FCD34D" font-family="sans-serif" font-size="15">Main Bazar, Kufri • Helpline: +91 8219428711</text>
+      </svg>`;
+      imgElement.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+  </script>
 
-  <!--model bottom  fixed-->
-
-  <!--inc-menu-->
-    <!--Top-->
-  <!-- Navbar -->
-   
-  <div class="w3-row w3-white" style="position: sticky; top: 0; z-index: 4;
-  padding: 6px 16px;">
-    <div class="w3-content w3-bar w3-left-align w3-large" style="max-width: 1100px;">
-      <span class="w3-bar-item w3-hide-medium w3-hide-large w3-right " style="margin-right: -16px;">
-
-        <a href="https://wa.me/918628918966">
-          <button class="w3-button w3-small w3-deep-orange w3-card"
-            style="border-radius:30px; padding: 5px 12px; ">
-            <b>Book Now</b>
-        </button></a>
-      </span>
-
-      
-
-
-
-
-
-      <a href="https://kufri-horse-ride.github.io" class="w3-bar-item w3-button w3-hover-none"
-        style="padding:6px 12px; padding-left: 0px;">
-        <div class="w3-large ">
-          
-          <div class="" style=" padding-top: 1px;">
-            <b style="font-size: 14px; padding-left: 12px;">Kufri Horse Ride</b>
-          </div>
-
-        </div>
-      </a>
-
-
-
-
-
-
-
-      <div class="w3-hide-small w3-bar-item w3-right">
-        <a href="mailto:khorseride@gmail.com">
-        <div class="w3-col" style="width: 30px;"> 
-          <svg class="" style="margin-top: 3px;" fill="#111111" width="26px" height="26px" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-iconid="353196" data-svgname="Mail with circle"><path d="M10 .4C4.698.4.4 4.698.4 10s4.298 9.6 9.6 9.6 9.6-4.298 9.6-9.6S15.302.4 10 .4zM6.231 7h7.52c.399 0 .193.512-.024.643-.217.13-3.22 1.947-3.333 2.014s-.257.1-.403.1a.793.793 0 0 1-.402-.1L6.255 7.643C6.038 7.512 5.833 7 6.231 7zM14 12.5c0 .21-.252.5-.444.5H6.444C6.252 13 6 12.71 6 12.5V8.853c0-.092-.002-.211.172-.11l3.417 2.015a.69.69 0 0 0 .402.1c.146 0 .252-.011.403-.1l3.434-2.014c.174-.102.172.018.172.11V12.5z"></path></svg>
-            </div>
-            <div class="w3-rest">
-            <strong class="w3-small ">
-            khorseride@gmail.com</strong></div></a>
-      </div>
-      <div class="w3-hide-small w3-bar-item w3-right">
-        <a href="tel:+918628918966" aria-label="Call Me Now">
-          <svg class="" style="margin-top: 3px;" width="28px" height="28px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" data-iconid="440036" data-svgname="Phone circle fill">
-<path fill-rule="evenodd" clip-rule="evenodd" d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12ZM10 8H8.44444C8.2 8 8 8.2 8 8.44444C8 12.6178 11.3822 16 15.5556 16C15.8 16 16 15.8 16 15.5556V14.0044C16 13.76 15.8 13.56 15.5556 13.56C15.0044 13.56 14.4667 13.4711 13.9689 13.3067C13.9244 13.2889 13.8756 13.2844 13.8311 13.2844C13.7156 13.2844 13.6044 13.3289 13.5156 13.4133L12.5378 14.3911C11.28 13.7467 10.2489 12.72 9.60889 11.4622L10.5867 10.4844C10.7111 10.36 10.7467 10.1867 10.6978 10.0311C10.5333 9.53333 10.4444 9 10.4444 8.44444C10.4444 8.2 10.2444 8 10 8ZM9.77333 10.04C9.66667 9.67111 9.6 9.28445 9.57333 8.88889H8.90222C8.94222 9.47556 9.05778 10.04 9.24 10.5733L9.77333 10.04ZM15.1111 14.4311C14.72 14.4044 14.3333 14.3378 13.9556 14.2311L13.4222 14.76C13.96 14.9378 14.5244 15.0533 15.1111 15.0933V14.4311Z" fill="#111111"></path>
-</svg>
-          </a>
-      </div>
-
-
-
-
-
-    </div>
-
-
-  </div>
- <!-- Navbar on small screens -->
-
-  <!-- Home Header -->
-  <div class=" w3-row w3-display-container w3-light-gray" style=" margin-top:0px; overflow: hidden;  
-">
-
-
-
-
-
-
-
-
-    <div class="w3-row w3-content" style="max-width: 1100px;">
-
-      <div class="w3-half w3-padding" >
-
-
-        <h1 style="font-size:28px; margin-top: 40px;"><strong>Experience The <br>Best <span
-              class="w3-text-deep-orange">Kufri Horse Ride</span> to Mahasu Peak</h1>
-            <br><span class="w3-large">Starting From : ₹-500 / Person</span> </strong>
-
-
-        <p class="w3-small">Escape into the breathtaking landscapes of Shimla and experience the charm of the Himalayas like never before. Because the trail to the famous Mahasu Peak is steep and rugged, a <strong>Kufri horse ride</strong> is the most popular and exciting way to navigate the terrain while enjoying panoramic views of the snow-capped mountains. Whether you are visiting with family or seeking a solo adventure, saddle up for an unforgettable journey through towering deodars and misty slopes.</p>
-        <a href="https://wa.me/918628918966"
-          class="w3-bar-item w3-button w3-small  w3-hover-white w3-deep-orange w3-card"
-          style="border-radius: 30px; margin-top:8px; margin-right: 8px;"><b>Book Now</b></a>
-        <a href="tel:+918628918966"
-          class="w3-bar-item w3-button w3-small  w3-hover-white w3-white w3-card"
-          style="border-radius: 30px; margin-top:8px; margin-right: 8px;"><b>Call Us Now</b>
+  <!-- ========================================================================
+       1. STICKY TOP NAVIGATION BAR
+       ======================================================================== -->
+  <header class="site-navbar">
+    <div class="site-container">
+      <div class="nav-inner">
+        <!-- Brand Identity -->
+        <a href="#home" class="brand-link">
+          <span class="brand-badge">
+            <i class="fa-solid fa-horse-head"></i>
+          </span>
+          <span>
+            <span class="brand-title">Kufri Horse Ride</span>
+            <span class="brand-sub">Mahasu Peak • 2,720m</span>
+          </span>
         </a>
 
-<div style="height: 20px;" class="w3-hide-large w3-hide-medium "></div>
-      </div>
+        <!-- Desktop Navigation Links -->
+        <nav class="desktop-nav-links w3-hide-small w3-hide-medium" aria-label="Primary Navigation">
+          <a href="#experience">Experience</a>
+          <a href="#packages">Packages &amp; Tariff</a>
+          <a href="#gallery">Trail Gallery</a>
+          <a href="#safety">Safety &amp; Route</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Location &amp; Book</a>
+        </nav>
 
-      <div class="w3-half w3-right" style="height: 440px;">
-
-
-
-
-       
-
-
-        
-          <img alt="web development at shimla" src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQtvPYEb4aGSWc-rixwf58Ni2-blHZR-WNEu5sq5BQbm6QbhzkfpygDl4jU-6Y3ZU8WqSfh2ZC394O60K58k5t4_blZuKaCDBIC12yxPdzCLTq7h3kELflj_xxC1DYSrIAG2kq=s680-w680-h510-rw" style="object-fit: cover; overflow: hidden; height: 100%; width: 100%;">
-
-
-
-
-      </div>
-
-    </div>
-
-
-
-
-  </div>
-  <!--Home Nav 2-->
-
-
-
-
-  <div class="w3-row w3-center w3-light-gray w3-border-top w3-border-white" style="padding: 12px 6px;">
-    <div class="w3-col s3 m3 l3 w3-small">
-      <span class="w3-large">4.8</span><br>
-      Rating
-    </div>
-    <div class="w3-col s3 m3 l3 w3-small">
-      <span class="w3-large">100+</span><br>
-      Projects Done
-    </div>
-    <div class="w3-col s3 m3 l3 w3-small">
-      <span class="w3-large">100k+</span><br>
-      Lines Of Code
-    </div>
-    <div class="w3-col s3 m3 l3 w3-small">
-      <span class="w3-large">98+</span><br>
-      Happy Clients
-    </div>
-  </div>
-  <!--Special Offers-->
-
-
-  <!--small-->
-
-  <!--large-->
-
-  <div class="w3-row w3-content w3-padding-32">
-    <div class="w3-half w3-padding">
-      <h2 class="w3-xlarge " style="margin-top: 40px;"><b>
-          The Journey: What to Expect</b></h2>
-      <p class=" w3-small">The ride begins at the Kufri parking area or the main market and takes you up to <b>Mahasu Peak</b>, the highest point in Kufri (2,720 meters).</p>
-      <ul>
-        <li><b>The Trail:</b> The path is approximately <b>2 to 3 kilometers</b> long. While it can be hiked, the terrain is often muddy and slippery (especially in winter and monsoon), making the horse ride a practical necessity rather than just a fun activity.</li>
-        <li><b>Duration:</b> It typically takes <b>30 to 40</b> minutes to reach the top.</li>
-      <li><b>The Views:</b> As your horse climbs the winding path, you will see the dense reserve forest on one side and the sprawling valley on the other. On clear days, the peak offers spectacular views of the Badrinath and Kedarnath ranges.</li>
-      </ul>
-      <button href="https://wa.me/918628918966"
-        class="w3-bar-item w3-button w3-small w3-hover-white w3-deep-orange w3-card"
-        style="border-radius: 30px; margin-top:8px; margin-right: 8px;"><b>Book Now</b></button>
-    </div>
-    <div class="w3-half" style="padding: 10px;">
-      <div class="w3-row" style="padding: 6px; height: 350px;">
-        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCx9E_5iIOr-oL5R_-MonVyYTUhQLcn23emu1Lt63pRVG2Z49Wu2cPPLOZPbjPmLjrKKH39Z0trEWGDwPutMQeyjn7BiqCLGenJJ7YMX_FhP-ten0U8fDrZ9Vu_h7gufDPbZFcMg=s680-w680-h510-rw" style="object-fit: cover; overflow: hidden; height: 100%; width: 100%;">
-        
-      </div>
-    
-
-    </div>
-
-  </div>
-
-  <!--Work Portofolio-->
-  <div class="w3-row w3-content w3-padding-32">
-    <div class="w3-third w3-padding">
-      <h2 class="w3-xlarge "><b>Pricing Guide: Official Rates vs. Market Reality</b></h2>
-      <p class=" w3-small">One of the biggest concerns for tourists is overcharging. Here is the transparent breakdown of costs for 2025-2026.</p>
-      <p><b>Pro Tip:</b> Always negotiate and confirm if the price is for a "Round Trip" (up and down) before sitting on the horse.</p>
-      <button href="https://wa.me/918628918966"
-        class="w3-bar-item w3-button w3-small w3-hover-white w3-deep-orange"
-        style="border-radius: 30px; margin-top:8px; margin-right: 8px;"><b>Book Now</b></button>
-    </div>
-    <div class="w3-third" style="padding: 10px;">
-      <div class="w3-row" style="padding: 6px; height: 350px;">
-     <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmcjOAShQw6U3nGoA_J3poZgozdE-IkiXSoyFIDJuua2tARsT1DRF0ugPPBjmTX0dQNWFlqzwvUtplZNLmZl50lNGFVj3YmbHj7bwwwLAXCZRmqRxQL7ugvFyUhL9dCFMGR5RKifGdXms=s680-w680-h510-rw" style="overflow: hidden; object-fit: cover; height: 100%; width: 100%;">
-      </div>
-    
-
-    </div>
-    <div class="w3-third w3-padding">
-
-      <h2 class="w3-xlarge "><b>Watch Out for the "Points" Scam</b></h2>
-<p>When booking your ride, handlers may offer you packages covering "5 Points" or "8 Points" (like Apple Garden, Shooting Point, Valley View, etc.).</p>
-      <ul class="w3-small ">
-        <li><b>The Reality:</b> Most of these "points" are simply stops along the same single path to the peak.</li>
-        <li><b>Our Advice:</b> Do not pay extra for "more points." Simply ask for a standard Kufri horse ride to the top of Mahasu Peak and back. You will naturally see all these views on the way up.</li>
-      </ul>
-
-    </div>
-  </div>
-  <!--333-->
-  <div class="w3-row w3-content w3-padding-32">
-
-    <div class="w3-half" style="padding: 10px;">
-      <div class="w3-row" style="padding: 6px; height: 350px;">
-     <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8vTfoQYuOm-EZ8nudsHLpC_1pe-qxpwnQtkffpMv-dp4eB-Sryo2jlSYwBPc1Ai9yBVzkqQb3saxC8k1uEwfJfRU440chBeJkLHXvd-1zoxBzXv4zRQHH6gnTXDvvk78FYyU8=s680-w680-h510-rw" style="overflow: hidden; object-fit: cover; height: 100%; width: 100%;">
-      </div>
-      
-
-    </div>
-    <div class="w3-half w3-padding">
-      <h2 class="w3-xlarge "><b>Essential Safety & Travel Tips</b></h2>
-      <p>To ensure your adventure is safe and enjoyable, keep these expert tips in mind:</p>
-
-      <ul class="w3-small ">
-        <li><b>Footwear Matters:</b> The trail is full of mule dung and slush. If you don't have waterproof trekking shoes, rent gumboots from the local shops before the ride.</li>
-        <li><b>Back Pain Alert:</b> The ride can be jerky. If you have severe back issues or are pregnant, it is safer to skip the ride and enjoy the views from the base.</li>
-        <li><b>Check the Weather:</b> Rides may be suspended during heavy snowstorms or torrential rain for safety.</li>
-      <li><b>Hold Tight:</b> Always hold the saddle handle firmly, especially during the steep ascent and descent.</li>
-      </ul>
-    
-
-      
-      <button href="https://wa.me/918628918966"
-        class="w3-bar-item w3-button w3-small w3-hover-white w3-deep-orange"
-        style="border-radius: 30px; margin-top:8px; margin-right: 8px;"><b>Book Now</b></button>
-
-    </div>
-
-  </div>
-  <!--Work Portofolio-->
-  <div class="w3-row w3-content ">
-    <div class="w3-row-padding w3-padding-16">
-      <h2 class="w3-large w3-margin-bottom" style="padding: 8px;"><b>Our Services</b></h2>
-      <div class="w3-third" style="margin-bottom: 30px;">
-        <div class="w3-row w3-round-xlarge w3-card" style="background-color: #222222; height: 240px;">
-          <img class="w3-round-xlarge" src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhCoYauzhadWi6YG-AOsC9jcBizz7O0sgvz0zxa-gltnu1sceQLUTR7qhJsriENweEoBGYKn9RYrjOPIEppx1iY0Y0VhgXULA3u1a5l5GBlTrfm7e9owaW6KWmIw0QY8wTxdL6=s680-w680-h510-rw" alt="web development at shimla"
-            style="object-fit: cover; overflow: hidden; height: 100%; width:100%">
+        <!-- Primary Call CTA & Mobile Menu Toggle -->
+        <div class="nav-actions">
+          <a href="tel:+918219428711" class="btn-primary-gold btn-nav-compact">
+            <i class="fa-solid fa-phone"></i>
+            <span>8219428711</span>
+          </a>
+          <button type="button" class="mobile-menu-toggle w3-hide-large" onclick="toggleMobileNav()" aria-label="Open Navigation Menu" aria-expanded="false" id="navToggleBtn">
+            <i class="fa-solid fa-bars" id="navToggleIcon"></i>
+          </button>
         </div>
-        <h3 class="w3-large"><b>Horse Ride Service</b></h3>
-        <p class="w3-small"><b>Duration:</b> 30 To 40 Minutes</p>
-       
-        <p class="w3-small"><b>Distance ( KM ):</b> 2 To 3 Km</p>
-        <b class="w3-xlarge" style="margin-top: 0px;">INR 5,00 <span class="w3-small w3-text-gray">Per Person</span> </b>
-        <div class="w3-row" style="margin-top: 6px;">
-           
-              
-            <a href="tel:+918628918966">
-              <button  class="w3-button w3-small w3-deep-orange" style="border-radius: 30px;">Book Now</button>
-</a>
-         
+      </div>
+
+      <!-- Mobile Dropdown Drawer -->
+      <nav id="mobileNavDrawer" class="mobile-drawer w3-hide w3-hide-large" aria-label="Mobile Navigation">
+        <a href="#experience" onclick="closeMobileNav()">Experience</a>
+        <a href="#packages" onclick="closeMobileNav()">Packages &amp; Tariff</a>
+        <a href="#gallery" onclick="closeMobileNav()">Trail Gallery</a>
+        <a href="#safety" onclick="closeMobileNav()">Safety &amp; Route</a>
+        <a href="#reviews" onclick="closeMobileNav()">Google Reviews</a>
+        <a href="#contact" onclick="closeMobileNav()">Location &amp; Book</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       2. HERO SECTION WITH QUICK TRUST STRIP
+       ======================================================================== -->
+  <section id="home" class="hero-wrapper">
+    <img
+      src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=1600&q=85"
+      alt="Guided horse ride through Himalayan mountain trails to Mahasu Peak in Kufri"
+      class="hero-bg-image"
+      loading="eager"
+      onerror="applyTrailFallback(this, 'Kufri Horse Ride • Mahasu Peak (2,720m)')"
+    >
+    <div class="hero-gradient-mask"></div>
+
+    <div class="site-container">
+      <div class="hero-inner">
+        <!-- Google Business Trust Badges -->
+        <div class="hero-badges">
+          <span class="hero-badge-pill">
+            <i class="fa-solid fa-star" style="color: #FCD34D;"></i> 4.8★ Google Rated
+          </span>
+          <span class="hero-badge-pill">
+            <i class="fa-solid fa-clock" style="color: #FCD34D;"></i> Open 24 Hours
+          </span>
+          <span class="hero-badge-pill">
+            <i class="fa-solid fa-location-dot" style="color: #FCD34D;"></i> Main Bazar, Kufri
+          </span>
+        </div>
+
+        <h1 class="hero-title">
+          Kufri Horse Ride — Guided Expedition to <span>Mahasu Peak</span>
+        </h1>
+
+        <p class="hero-lead">
+          Ride up to <strong>2,720 meters</strong> along a serene 2–3 km Himalayan deodar reserve forest trail. Enjoy a 30–40 minute round-trip horse or pony ride escorted by experienced local handlers with <strong>upfront, scam-free rates</strong>.
+        </p>
+
+        <!-- Dual Primary CTAs -->
+        <div class="hero-cta-group">
+          <a href="#booking-section" class="btn-primary-gold">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Book Ride Online</span>
+          </a>
+          <a href="tel:+918219428711" class="btn-secondary-light">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>Call +91 8219428711</span>
+          </a>
+          <a href="https://wa.me/918219428711?text=Hello%20Kufri%20Horse%20Ride%2C%20I%20would%20like%20to%20book%20a%20ride%20to%20Mahasu%20Peak." target="_blank" rel="noopener" class="btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>WhatsApp 8219428711</span>
+          </a>
+        </div>
+
+        <!-- Quick Trust Strip -->
+        <div class="hero-trust-strip">
+          <div class="trust-stat-box">
+            <div class="trust-stat-value">2,720 m</div>
+            <div class="trust-stat-label">Mahasu Summit Altitude</div>
           </div>
+          <div class="trust-stat-box">
+            <div class="trust-stat-value">30–40 Min</div>
+            <div class="trust-stat-label">Guided Round-Trip</div>
+          </div>
+          <div class="trust-stat-box">
+            <div class="trust-stat-value">₹500 / Rider</div>
+            <div class="trust-stat-label">All Viewpoints Included</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. RIDE EXPERIENCE HIGHLIGHTS
+       ======================================================================== -->
+  <section id="experience" class="site-section section-bg-white">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-eyebrow">Authentic Himalayan Trail</span>
+        <h2 class="section-title">Why Ride With Kufri Horse Ride?</h2>
+        <p class="section-subtitle">
+          Starting right from Main Bazar, Kufri (171012), our well-cared-for mountain horses, calm kids ponies, and veteran local handlers make your ascent safe and memorable.
+        </p>
       </div>
 
-     <div class="w3-third" style="margin-bottom: 30px;">
-        <div class="w3-row w3-round-xlarge w3-card" style="background-color: #222222; height: 240px;">
-          <img class="w3-round-xlarge" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS64sTkCpxtJtGqxThXu3VQ5GEW_KYv-duviA&s" alt="web development at shimla"
-            style="object-fit: cover; overflow: hidden; height: 100%; width:100%">
-        </div>
-        <h3 class="w3-large"><b>Suv Ride To Mahsu Peak</b></h3>
-        <p class="w3-small"><b>Duration:</b> 30 To 40 Minutes</p>
-       
-        <p class="w3-small"><b>Distance ( KM ):</b> 2 To 3 Km</p>
-        <b class="w3-xlarge" style="margin-top: 0px;">INR 1,000 <span class="w3-small w3-text-gray">Per Person</span> </b>
-        <div class="w3-row" style="margin-top: 6px;">
-           
-              
-            <a href="tel:+918628918966">
-              <button  class="w3-button w3-small w3-deep-orange" style="border-radius: 30px;">Book Now</button>
-</a>
-         
+      <div class="grid-4">
+        <article class="surface-card">
+          <div class="card-icon-box">
+            <i class="fa-solid fa-tree"></i>
           </div>
-      </div>
-
-
-
-    </div>
-  </div>
-
-
-  <style>
-  /* FAQ Container Styling */
-  .kufri-faq-container {
-    max-width: 800px;
-    margin: 40px auto;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    padding: 0 15px;
-  }
-
-  .kufri-faq-heading {
-    text-align: center;
-    color: #2c3e50;
-    margin-bottom: 30px;
-    font-size: 1.8rem;
-  }
-
-  /* The Question Box (Accordion) */
-  details.kufri-faq-item {
-    background-color: #f9f9f9;
-    border: 1px solid #e0e0e0;
-    border-radius: 8px;
-    margin-bottom: 15px;
-    padding: 15px;
-    transition: all 0.3s ease;
-  }
-
-  /* Hover Effect */
-  details.kufri-faq-item:hover {
-    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
-    border-color: #d0d0d0;
-  }
-
-  /* The Question Text */
-  summary.kufri-faq-question {
-    font-weight: 600;
-    font-size: 1.1rem;
-    cursor: pointer;
-    list-style: none; /* Hides default triangle in some browsers */
-    color: #333;
-    position: relative;
-    padding-right: 30px;
-  }
-
-  /* Custom Plus Icon */
-  summary.kufri-faq-question::after {
-    content: '+';
-    position: absolute;
-    right: 0;
-    font-weight: bold;
-    color: #e67e22;
-    font-size: 1.5rem;
-    line-height: 1rem;
-  }
-
-  /* Change to Minus when open */
-  details[open] summary.kufri-faq-question::after {
-    content: '-';
-  }
-
-  /* The Answer Text */
-  .kufri-faq-answer {
-    margin-top: 15px;
-    line-height: 1.6;
-    color: #555;
-    padding-top: 10px;
-    border-top: 1px solid #eee;
-  }
-</style>
-  <div class="kufri-faq-container">
-  <h2 class="kufri-faq-heading">Frequently Asked Questions</h2>
-
-  <details class="kufri-faq-item">
-    <summary class="kufri-faq-question">Is the Kufri horse ride safe for children?</summary>
-    <div class="kufri-faq-answer">
-      Yes, thousands of children enjoy the ride every year. The ponies are well-trained and accustomed to the path. For very small children, a handler will walk alongside the horse to ensure safety.
-    </div>
-  </details>
-
-  <details class="kufri-faq-item">
-    <summary class="kufri-faq-question">Can we walk to Mahasu Peak instead of taking a horse?</summary>
-    <div class="kufri-faq-answer">
-      Technically, yes, you can hike. However, the path is shared with hundreds of horses, making it extremely muddy and slushy. Walking can be difficult and messy, which is why most tourists prefer the horse ride.
-    </div>
-  </details>
-
-  <details class="kufri-faq-item">
-    <summary class="kufri-faq-question">What is the best time to visit for the ride?</summary>
-    <div class="kufri-faq-answer">
-      The ride is open year-round! Visit in <strong>Winter (Dec-Feb)</strong> for a magical snowy experience, or <strong>Summer (April-June)</strong> for pleasant weather and clear views of the Himalayas.
-    </div>
-  </details>
-</div>
-  <!--end Work Portofolio-->
-<div class="w3-content w3-margin-top" style="max-width:1100px;">
-
-<!--The Grid -->
- 
-
-  <!-- End Page Container -->
-  </div>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "Is the Kufri horse ride safe for children?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, thousands of children enjoy the ride every year. The ponies are well-trained and accustomed to the path. For very small children, a handler will walk alongside the horse to ensure safety."
-    }
-  }, {
-    "@type": "Question",
-    "name": "Can we walk to Mahasu Peak instead of taking a horse?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Technically, yes, you can hike. However, the path is shared with hundreds of horses, making it extremely muddy and slushy. Walking can be difficult and messy, which is why most tourists prefer the horse ride."
-    }
-  }, {
-    "@type": "Question",
-    "name": "What is the best time to visit for the ride?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The ride is open year-round! Visit in Winter (Dec-Feb) for a magical snowy experience, or Summer (April-June) for pleasant weather and clear views of the Himalayas."
-    }
-  }]
-}
-</script>
-
-
-  <!--more-->
-
-
-
-
-  <!-- End Grid/Pricing tables -->
-  </div>
-
-  <!-- Footer -->
-   <footer class=" w3-dark-gray w3-margin w3-round-xlarge w3-padding-16 ">
-    <!-- Footer -->
-    <div class="w3-padding-32" style="margin: 0px 16px; border-radius: 10px;">
-      <div class="w3-content">
-        <div class="w3-half">
-          <a href="https://kufri-horse-ride.github.io/" class="w3-bar-item w3-button w3-hover-none" style="padding:6px 12px; padding-left: 0px;">
-        <div class="w3-large ">
-         
-          <div class="" style=" padding-top: 16px;">
-            <b style="font-size: 18px;">Kufri Horse Ride</b>
-          </div>
-
-        </div>
-      </a>
-
-
-
-
-          <p class="w3-small w3-row" style="margin-right: 12px;">
-          Your trusted guide for safe and affordable horse riding experiences to Mahasu Peak. We connect tourists with registered local horse owners for a transparent and hassle-free adventure in Shimla.</strong></p>
-         
-
-          <div class="w3-margin w3-padding w3-hide-large w3-hide-medium"></div>
-        </div>
-
-      
-        <div class="w3-half">
-
-          <h2 class="w3-large"><b>Contact For Your Project Get Done</b></h2>
-          <p class=" w3-small">Contact Me Through The Following Channels :
+          <h3 class="card-heading">Deodar Reserve Forest</h3>
+          <p class="card-body-text">
+            Follow a 2–3 km shaded cedar bridleway inaccessible to regular tourist vehicles, surrounded by crisp mountain air.
           </p>
-          <span class="w3-col l12  m12 s12 w3-small" style="padding: 5px 0px ;">
-            
-            <a href="tel:8628918966">
-              <sapn class="" style="font-size: 13px; margin: 0px;">
-<div class="w3-col" style="width: 30px;">
- <svg class="w3-card" style="margin-top: 3px;" width="28px" height="28px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" data-iconid="440036" data-svgname="Phone circle fill">
-<path fill-rule="evenodd" clip-rule="evenodd" d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12ZM10 8H8.44444C8.2 8 8 8.2 8 8.44444C8 12.6178 11.3822 16 15.5556 16C15.8 16 16 15.8 16 15.5556V14.0044C16 13.76 15.8 13.56 15.5556 13.56C15.0044 13.56 14.4667 13.4711 13.9689 13.3067C13.9244 13.2889 13.8756 13.2844 13.8311 13.2844C13.7156 13.2844 13.6044 13.3289 13.5156 13.4133L12.5378 14.3911C11.28 13.7467 10.2489 12.72 9.60889 11.4622L10.5867 10.4844C10.7111 10.36 10.7467 10.1867 10.6978 10.0311C10.5333 9.53333 10.4444 9 10.4444 8.44444C10.4444 8.2 10.2444 8 10 8ZM9.77333 10.04C9.66667 9.67111 9.6 9.28445 9.57333 8.88889H8.90222C8.94222 9.47556 9.05778 10.04 9.24 10.5733L9.77333 10.04ZM15.1111 14.4311C14.72 14.4044 14.3333 14.3378 13.9556 14.2311L13.4222 14.76C13.96 14.9378 14.5244 15.0533 15.1111 15.0933V14.4311Z" fill="#ffffff"></path>
-</svg></div>
-              <div class="w3-rest" style="padding-top: 7px;">
-              <strong>+91-8628918966</strong></div>
-              </sapn>
+        </article>
 
+        <article class="surface-card">
+          <div class="card-icon-box">
+            <i class="fa-solid fa-user-shield"></i>
+          </div>
+          <h3 class="card-heading">Dedicated Local Handler</h3>
+          <p class="card-body-text">
+            No riding experience needed. An experienced local guide walks alongside your horse or pony throughout the entire trail.
+          </p>
+        </article>
 
-            </a></span>
-          <span class="w3-col l12  m12 s12 w3-small" style="padding: 5px 0px ;">
-            
-            <a href="mailto:khorseride@gmail.com">
-              <sapn class="" style="font-size: 13px; margin: 0px;">
-<div class="w3-col" style="width: 30px;">
- <svg class="w3-card" style="margin-top: 3px;" fill="#ffffff" width="26px" height="26px" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-iconid="353196" data-svgname="Mail with circle"><path d="M10 .4C4.698.4.4 4.698.4 10s4.298 9.6 9.6 9.6 9.6-4.298 9.6-9.6S15.302.4 10 .4zM6.231 7h7.52c.399 0 .193.512-.024.643-.217.13-3.22 1.947-3.333 2.014s-.257.1-.403.1a.793.793 0 0 1-.402-.1L6.255 7.643C6.038 7.512 5.833 7 6.231 7zM14 12.5c0 .21-.252.5-.444.5H6.444C6.252 13 6 12.71 6 12.5V8.853c0-.092-.002-.211.172-.11l3.417 2.015a.69.69 0 0 0 .402.1c.146 0 .252-.011.403-.1l3.434-2.014c.174-.102.172.018.172.11V12.5z"></path></svg></div>
-<div class="w3-rest" style="padding-top: 7px;">
+        <article class="surface-card">
+          <div class="card-icon-box">
+            <i class="fa-solid fa-mountain-sun"></i>
+          </div>
+          <h3 class="card-heading">360° Peak &amp; Temple Views</h3>
+          <p class="card-body-text">
+            Reach Mahasu Peak (2,720m) to visit Nag Devta Temple and view the snow-clad Badrinath and Kedarnath ranges.
+          </p>
+        </article>
 
-                <strong>khorseride@gmail.com</strong>
-              </div>
-              </sapn>
-
-
-            </a></span>
-
-          <a href="https://wa.me/918628918966"><button class="w3-green w3-button w3-small w3-margin-top w3-text-black"
-              style="border-radius: 30px; padding: 6px 12px;"><i class="fab fa-whatsapp"
-                style="margin-right: 6px;"></i>Whatsapp Me Now</button></a>
-
-        </div>
-
-
-        <div class="w3-row">
-        </div>
-
-
-
+        <article class="surface-card">
+          <div class="card-icon-box">
+            <i class="fa-solid fa-tag"></i>
+          </div>
+          <h3 class="card-heading">Transparent Fixed Tariff</h3>
+          <p class="card-body-text">
+            Clear upfront round-trip rates with zero mid-trail surcharges. Confirm your slot via call or WhatsApp at <strong>+91 8219428711</strong>.
+          </p>
+        </article>
       </div>
     </div>
+  </section>
 
+  <!-- ========================================================================
+       4. TRAIL PACKAGES, TRANSPARENT TARIFF & INTERACTIVE FARE ESTIMATOR
+       ======================================================================== -->
+  <section id="packages" class="site-section section-bg-snow">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-eyebrow">Official Tariff &amp; Packages</span>
+        <h2 class="section-title">Transparent Round-Trip Rates</h2>
+        <p class="section-subtitle">
+          Every package covers your complete ascent from Main Bazar Kufri to Mahasu Peak, summit sightseeing time, and safe return descent.
+        </p>
+      </div>
+
+      <!-- "No Points Scam" Guarantee Notice -->
+      <div class="guarantee-banner">
+        <div class="guarantee-icon">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <div>
+          <h3 style="color: #FCD34D; font-size: 20px; font-weight: 700; margin-bottom: 6px;">
+            "No Points Scam" 100% Transparency Guarantee
+          </h3>
+          <p style="color: rgba(255,255,255,0.92); font-size: 14.5px; margin-bottom: 0; line-height: 1.6;">
+            Beware of unverified touts who quote a cheap base price and then demand extra money mid-way for "Valley View Point," "Apple Orchard Point," or "Temple Point." With <strong>Kufri Horse Ride</strong>, all viewpoints along the Mahasu Peak route are <strong>100% included</strong> in your single ₹500 round-trip fare.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3 Equal-Height Package Cards -->
+      <div class="grid-3">
+        <!-- Package 1 -->
+        <article class="surface-card pricing-card pricing-card-featured">
+          <div class="pricing-ribbon ribbon-gold">
+            <i class="fa-solid fa-fire"></i> Most Popular Choice
+          </div>
+          <div class="pricing-body">
+            <div>
+              <h3 class="card-heading" style="margin-bottom: 4px;">Standard Horse Ride</h3>
+              <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 0;">Main Bazar Kufri to Mahasu Peak</p>
+
+              <div class="price-pill">
+                <span class="price-figure">₹500</span>
+                <span class="price-unit"> / person (Round Trip)</span>
+              </div>
+
+              <ul class="checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span><strong>30–40 mins</strong> scenic round-trip ride</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>2–3 km deodar reserve forest trail</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>15–20 mins halt at Mahasu Peak &amp; Nag Temple</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>All viewpoints included — zero extra fees</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>Personal handler accompanying your horse</span></li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="choosePackage('Standard Horse Ride (₹500/person)')" class="btn-primary-gold" style="width: 100%;">
+              <span>Book Standard Horse</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Package 2 -->
+        <article class="surface-card pricing-card">
+          <div class="pricing-ribbon ribbon-pine">
+            <i class="fa-solid fa-child-reaching"></i> Family &amp; Kids Favorite
+          </div>
+          <div class="pricing-body">
+            <div>
+              <h3 class="card-heading" style="margin-bottom: 4px;">Family &amp; Kids Pony Ride</h3>
+              <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 0;">Gentle Ponies + Close Handler Escort</p>
+
+              <div class="price-pill">
+                <span class="price-figure">₹500</span>
+                <span class="price-unit"> / person (Round Trip)</span>
+              </div>
+
+              <ul class="checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span>Calm, sure-footed ponies ideal for children</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>Dedicated handler walking right beside</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>Comfortable paced ascent &amp; descent</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>Photo stops at forest &amp; snow clearings</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>All Mahasu Peak points 100% included</span></li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="choosePackage('Family & Kids Pony Ride (₹500/person)')" class="btn-primary-pine" style="width: 100%;">
+              <span>Book Family Pony</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Package 3 -->
+        <article class="surface-card pricing-card">
+          <div class="pricing-ribbon ribbon-forest">
+            <i class="fa-solid fa-truck-monster"></i> All-Weather Off-Road Option
+          </div>
+          <div class="pricing-body">
+            <div>
+              <h3 class="card-heading" style="margin-bottom: 4px;">4x4 SUV / Jeep Ride</h3>
+              <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 0;">Motorable Forest Track to Summit</p>
+
+              <div class="price-pill">
+                <span class="price-figure">₹1,000</span>
+                <span class="price-unit"> / person (Round Trip)</span>
+              </div>
+
+              <ul class="checklist">
+                <li><i class="fa-solid fa-circle-check"></i> <span>Ideal for senior citizens or back-pain comfort</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>4x4 mountain SUV traction on forest track</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>Sheltered cabin for chilly wind or drizzle</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>Direct drop near Mahasu Peak summit ridge</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span>Includes return drop at Main Bazar Kufri</span></li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="choosePackage('4x4 SUV / Jeep Ride (₹1,000/person)')" class="btn-primary-pine" style="width: 100%;">
+              <span>Book 4x4 Jeep</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Interactive Group Fare Estimator -->
+      <div class="estimator-panel">
+        <div style="margin-bottom: 20px;">
+          <span class="section-eyebrow" style="margin-bottom: 4px;">Instant Group Calculator</span>
+          <h3 class="card-heading" style="margin-bottom: 6px;">Calculate Your Group Ride Fare</h3>
+          <p class="card-body-text">
+            Enter the number of adult horses, kids ponies, or 4x4 jeep seats to preview your exact all-inclusive total.
+          </p>
+        </div>
+
+        <div class="estimator-inputs-grid">
+          <div class="form-group">
+            <label for="estHorses" class="form-label">Standard Horses (₹500 each)</label>
+            <input type="number" id="estHorses" class="form-control" min="0" max="25" value="2" oninput="calculateFare()">
+          </div>
+          <div class="form-group">
+            <label for="estPonies" class="form-label">Kids Ponies (₹500 each)</label>
+            <input type="number" id="estPonies" class="form-control" min="0" max="25" value="0" oninput="calculateFare()">
+          </div>
+          <div class="form-group">
+            <label for="estJeeps" class="form-label">4x4 Jeep Seats (₹1,000 each)</label>
+            <input type="number" id="estJeeps" class="form-control" min="0" max="25" value="0" oninput="calculateFare()">
+          </div>
+        </div>
+
+        <div class="estimator-result-bar">
+          <div>
+            <div style="font-size: 13.5px; color: var(--text-muted); font-weight: 600;">
+              Estimated Round-Trip Total (<span id="estRiderCount">2</span> Riders):
+            </div>
+            <div style="font-size: 28px; font-weight: 800; color: var(--pine-dark); line-height: 1.2;">
+              ₹<span id="estTotalFare">1,000</span>
+              <span style="font-size: 13px; font-weight: 500; color: var(--forest-accent);">(All Viewpoints Included)</span>
+            </div>
+          </div>
+          <button type="button" onclick="transferEstimateToForm()" class="btn-primary-gold">
+            <i class="fa-solid fa-check"></i>
+            <span>Apply to Booking Form</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. PHOTO GALLERY WITH RESPONSIVE LIGHTBOX
+       ======================================================================== -->
+  <section id="gallery" class="site-section section-bg-white">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-eyebrow">Trail &amp; Summit Visuals</span>
+        <h2 class="section-title">Kufri to Mahasu Peak Photo Gallery</h2>
+        <p class="section-subtitle">
+          Preview the deodar forest bridleway, winter snow trails, and panoramic Himalayan views awaiting you. Tap any photo to enlarge.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Photo 1 -->
+        <div class="gallery-card" onclick="openPhotoLightbox(this)">
+          <img
+            src="https://images.unsplash.com/photo-1598974357801-cbca100e65d3?auto=format&fit=crop&w=900&q=80"
+            alt="Mountain horses prepared for guided rides at Main Bazar Kufri"
+            data-title="Main Bazar Kufri Base Camp"
+            data-desc="Well-trained mountain horses and local handlers ready at Main Bazar, Kufri (171012)."
+            loading="lazy"
+            onerror="applyTrailFallback(this, 'Main Bazar Kufri Base')"
+          >
+          <div class="gallery-overlay">
+            <div style="font-weight: 700; font-size: 15px;">Main Bazar Kufri Base</div>
+            <div style="font-size: 12.5px; color: #FCD34D;"><i class="fa-solid fa-expand"></i> Tap to inspect</div>
+          </div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="gallery-card" onclick="openPhotoLightbox(this)">
+          <img
+            src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80"
+            alt="Dense Himalayan deodar reserve forest trail in Kufri"
+            data-title="Himalayan Deodar Reserve Trail"
+            data-desc="A serene 2–3 km cedar forest path leading steadily toward Mahasu Peak."
+            loading="lazy"
+            onerror="applyTrailFallback(this, 'Deodar Reserve Trail')"
+          >
+          <div class="gallery-overlay">
+            <div style="font-weight: 700; font-size: 15px;">Deodar Reserve Trail</div>
+            <div style="font-size: 12.5px; color: #FCD34D;"><i class="fa-solid fa-expand"></i> Tap to inspect</div>
+          </div>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="gallery-card" onclick="openPhotoLightbox(this)">
+          <img
+            src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+            alt="Snow-capped Himalayan peaks seen from Mahasu Peak Kufri"
+            data-title="Mahasu Peak Summit (2,720m)"
+            data-desc="Panoramic clear-day views extending to the Badrinath and Kedarnath Himalayan ranges."
+            loading="lazy"
+            onerror="applyTrailFallback(this, 'Mahasu Peak Summit (2,720m)')"
+          >
+          <div class="gallery-overlay">
+            <div style="font-weight: 700; font-size: 15px;">Mahasu Peak Summit (2,720m)</div>
+            <div style="font-size: 12.5px; color: #FCD34D;"><i class="fa-solid fa-expand"></i> Tap to inspect</div>
+          </div>
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="gallery-card" onclick="openPhotoLightbox(this)">
+          <img
+            src="https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?auto=format&fit=crop&w=900&q=80"
+            alt="Snow-covered Kufri winter trail for guided horse riding"
+            data-title="Kufri Winter Snow Ridge (Dec – Feb)"
+            data-desc="Sure-footed Himalayan horses navigate snow-covered mountain trails with ease."
+            loading="lazy"
+            onerror="applyTrailFallback(this, 'Kufri Winter Snow Ridge')"
+          >
+          <div class="gallery-overlay">
+            <div style="font-weight: 700; font-size: 15px;">Kufri Winter Snow Ridge</div>
+            <div style="font-size: 12.5px; color: #FCD34D;"><i class="fa-solid fa-expand"></i> Tap to inspect</div>
+          </div>
+        </div>
+
+        <!-- Photo 5 -->
+        <div class="gallery-card" onclick="openPhotoLightbox(this)">
+          <img
+            src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&w=900&q=80"
+            alt="Saddled pony ready for family and kids rides in Kufri"
+            data-title="Family & Kids Guided Pony Ride"
+            data-desc="Gentle ponies paired with a personal handler walking beside children and beginners."
+            loading="lazy"
+            onerror="applyTrailFallback(this, 'Family & Kids Pony Ride')"
+          >
+          <div class="gallery-overlay">
+            <div style="font-weight: 700; font-size: 15px;">Family &amp; Kids Pony Ride</div>
+            <div style="font-size: 12.5px; color: #FCD34D;"><i class="fa-solid fa-expand"></i> Tap to inspect</div>
+          </div>
+        </div>
+
+        <!-- Photo 6 -->
+        <div class="gallery-card" onclick="openPhotoLightbox(this)">
+          <img
+            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+            alt="Shimla valley and ridge overlook along the Kufri horse trail"
+            data-title="Shimla Valley & Ridge Overlook"
+            data-desc="Every scenic overlook along the trail is included in your ₹500 round-trip ticket."
+            loading="lazy"
+            onerror="applyTrailFallback(this, 'Shimla Valley Overlook')"
+          >
+          <div class="gallery-overlay">
+            <div style="font-weight: 700; font-size: 15px;">Shimla Valley Overlook</div>
+            <div style="font-size: 12.5px; color: #FCD34D;"><i class="fa-solid fa-expand"></i> Tap to inspect</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. SAFETY & TRAIL ROUTE GUIDE
+       ======================================================================== -->
+  <section id="safety" class="site-section section-bg-snow">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-eyebrow">Route &amp; Preparation</span>
+        <h2 class="section-title">Trail Steps &amp; Rider Safety Guide</h2>
+        <p class="section-subtitle">
+          Know what to expect at every stage of the climb to 2,720 meters and how to prepare for a comfortable ride in any season.
+        </p>
+      </div>
+
+      <div class="grid-2-asymmetric">
+        <!-- Left Column: 4-Stage Trail Route -->
+        <div class="surface-card">
+          <h3 class="card-heading" style="margin-bottom: 20px;">4-Stage Mahasu Peak Route</h3>
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div style="display: flex; align-items: flex-start; gap: 14px;">
+              <span class="step-badge">1</span>
+              <div>
+                <h4 style="font-size: 16px; font-weight: 700; margin: 0 0 4px 0; color: var(--pine-dark);">Main Bazar Kufri Boarding</h4>
+                <p class="card-body-text">Meet your handler at Main Bazar, Kufri (171012), mount safely using our boarding step, and adjust stirrups.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; gap: 14px;">
+              <span class="step-badge">2</span>
+              <div>
+                <h4 style="font-size: 16px; font-weight: 700; margin: 0 0 4px 0; color: var(--pine-dark);">Deodar Forest Climb (2–3 km)</h4>
+                <p class="card-body-text">Ascend through shaded Himalayan cedar woods at a steady, comfortable pace guided by your handler.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; gap: 14px;">
+              <span class="step-badge">3</span>
+              <div>
+                <h4 style="font-size: 16px; font-weight: 700; margin: 0 0 4px 0; color: var(--pine-dark);">Mahasu Peak &amp; Nag Devta Temple</h4>
+                <p class="card-body-text">Dismount at 2,720m for 15–20 minutes of summit photography, temple darshan, and Himalayan range views.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; gap: 14px;">
+              <span class="step-badge">4</span>
+              <div>
+                <h4 style="font-size: 16px; font-weight: 700; margin: 0 0 4px 0; color: var(--pine-dark);">Guided Return to Kufri Base</h4>
+                <p class="card-body-text">Ride safely back down the ridge trail to Main Bazar Kufri—completing your 30–40 minute round trip.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Safety Accordion -->
+        <div class="accordion-stack">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" onclick="toggleSafetyPanel('panel1', this)">
+              <span><i class="fa-solid fa-boot" style="color: var(--gold-warm); margin-right: 8px;"></i> 1. Recommended Footwear &amp; Winter Snow Boots</span>
+              <i class="fa-solid fa-chevron-down panel-arrow" style="transform: rotate(180deg);"></i>
+            </button>
+            <div id="panel1" class="accordion-content">
+              Wear closed-toe sports shoes, trekking boots, or warm winter boots with good grip. Avoid open sandals or heels. During winter snowfall (Dec–Feb), waterproof snow gumboots can be rented right at Main Bazar Kufri before mounting.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" onclick="toggleSafetyPanel('panel2', this)">
+              <span><i class="fa-solid fa-hand-holding-heart" style="color: var(--gold-warm); margin-right: 8px;"></i> 2. Saddle Posture &amp; Grip on Steep Slopes</span>
+              <i class="fa-solid fa-chevron-down panel-arrow"></i>
+            </button>
+            <div id="panel2" class="accordion-content w3-hide">
+              Hold the front saddle handle firmly with both hands, especially during the return descent. Lean slightly forward while climbing uphill and slightly back while descending, and let your handler manage the horse's pace.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" onclick="toggleSafetyPanel('panel3', this)">
+              <span><i class="fa-solid fa-notes-medical" style="color: var(--gold-warm); margin-right: 8px;"></i> 3. Back-Pain, Senior &amp; Pregnancy Advisory</span>
+              <i class="fa-solid fa-chevron-down panel-arrow"></i>
+            </button>
+            <div id="panel3" class="accordion-content w3-hide">
+              Guests with severe lower back pain, recent surgery, vertigo, or expectant mothers should choose our <strong>4x4 SUV / Jeep Ride (₹1,000/person)</strong> for a smooth, cushioned motorable ascent to Mahasu Peak.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" onclick="toggleSafetyPanel('panel4', this)">
+              <span><i class="fa-solid fa-temperature-low" style="color: var(--gold-warm); margin-right: 8px;"></i> 4. Weather Layers &amp; 24/7 Trail Conditions</span>
+              <i class="fa-solid fa-chevron-down panel-arrow"></i>
+            </button>
+            <div id="panel4" class="accordion-content w3-hide">
+              Mahasu Peak is 3°C–5°C cooler than Shimla town. Carry a windproof jacket, gloves in winter, and sunglasses. Call or WhatsApp <strong>+91 8219428711</strong> anytime for live snow and weather updates.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. VERIFIED GOOGLE MY BUSINESS GUEST REVIEWS
+       ======================================================================== -->
+  <section id="reviews" class="site-section section-bg-pine">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-eyebrow" style="color: #FCD34D;">Google Business Profile • 4.8★</span>
+        <h2 class="section-title" style="color: #FFFFFF;">Verified Guest Reviews</h2>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.85);">
+          Real feedback from families, couples, and solo travelers who rode with Kufri Horse Ride to Mahasu Peak.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Review 1 -->
+        <article class="review-card">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+              <span style="color: #FCD34D;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+              <span style="font-size: 12.5px; color: rgba(255,255,255,0.7);"><i class="fa-brands fa-google"></i> Google Review</span>
+            </div>
+            <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; font-style: italic; margin-bottom: 0;">
+              "An unforgettable mountain trail to Mahasu Peak! The deodar forest path was peaceful, and our local handler guided the horse carefully over every slope. Honest ₹500 rate with zero extra point drama."
+            </p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.14);">
+            <span class="reviewer-avatar">RS</span>
+            <div>
+              <div style="font-weight: 700; font-size: 14.5px; color: #FFFFFF;">Rohan Sharma</div>
+              <div style="font-size: 12.5px; color: #FCD34D;">Family Trip • Delhi NCR</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="review-card">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+              <span style="color: #FCD34D;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+              <span style="font-size: 12.5px; color: rgba(255,255,255,0.7);"><i class="fa-brands fa-google"></i> Google Review</span>
+            </div>
+            <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; font-style: italic; margin-bottom: 0;">
+              "We booked ponies for our two kids right at Main Bazar Kufri. The handlers walked right beside them the whole way up to Mahasu Peak and helped us click great family photos with the snowy peaks."
+            </p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.14);">
+            <span class="reviewer-avatar">AP</span>
+            <div>
+              <div style="font-weight: 700; font-size: 14.5px; color: #FFFFFF;">Ananya Patel</div>
+              <div style="font-size: 12.5px; color: #FCD34D;">Verified Rider • Ahmedabad</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="review-card">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+              <span style="color: #FCD34D;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+              <span style="font-size: 12.5px; color: rgba(255,255,255,0.7);"><i class="fa-brands fa-google"></i> Google Review</span>
+            </div>
+            <p style="color: #FFFFFF; font-size: 14.5px; line-height: 1.65; font-style: italic; margin-bottom: 0;">
+              "Super responsive on call (8219428711) early in the morning! My parents took the 4x4 Jeep while we rode horses, and we all met at Nag Devta Temple at the summit. Best organized ride in Kufri."
+            </p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.14);">
+            <span class="reviewer-avatar">VK</span>
+            <div>
+              <div style="font-weight: 700; font-size: 14.5px; color: #FFFFFF;">Vikramjit Kaur</div>
+              <div style="font-size: 12.5px; color: #FCD34D;">Group Traveler • Chandigarh</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       8. INSTANT BOOKING & LOCATION / DIRECTIONS
+       ======================================================================== -->
+  <section id="contact" class="site-section section-bg-snow">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-eyebrow">Reserve &amp; Reach Us</span>
+        <h2 class="section-title">Book Your Ride or Visit Main Bazar Kufri</h2>
+        <p class="section-subtitle">
+          Pre-book your preferred date and group size with zero online prepayment, or reach our Main Bazar Kufri counter directly.
+        </p>
+      </div>
+
+      <div class="grid-2-equal">
+        <!-- Left Card: Instant Booking Form -->
+        <div id="booking-section" class="surface-card">
+          <h3 class="card-heading" style="margin-bottom: 6px;">Instant Ride Reservation</h3>
+          <p class="card-body-text" style="margin-bottom: 20px;">
+            Fill in your details below to generate an instant WhatsApp reservation dispatched to <strong>+91 8219428711</strong>.
+          </p>
+
+          <form onsubmit="submitReservation(event)" class="form-stack">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="riderName" class="form-label">Full Name *</label>
+                <input type="text" id="riderName" class="form-control" required placeholder="e.g., Aarav Verma">
+              </div>
+              <div class="form-group">
+                <label for="riderPhone" class="form-label">Your Mobile Number *</label>
+                <input type="tel" id="riderPhone" class="form-control" required placeholder="e.g., 9876543210">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="rideDate" class="form-label">Preferred Ride Date *</label>
+                <input type="date" id="rideDate" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="riderCount" class="form-label">Number of Riders *</label>
+                <input type="number" id="riderCount" class="form-control" min="1" max="30" value="2" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="ridePackage" class="form-label">Select Ride Package *</label>
+              <select id="ridePackage" class="form-control">
+                <option value="Standard Horse Ride (₹500/person)">Standard Horse Ride (₹500/person)</option>
+                <option value="Family & Kids Pony Ride (₹500/person)">Family &amp; Kids Pony Ride (₹500/person)</option>
+                <option value="4x4 SUV / Jeep Ride (₹1,000/person)">4x4 SUV / Jeep Ride (₹1,000/person)</option>
+                <option value="Mixed Group (Horses + Kids Ponies / Jeep)">Mixed Group (Horses + Kids Ponies / Jeep)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="rideNotes" class="form-label">Arrival Time or Special Notes</label>
+              <textarea id="rideNotes" class="form-control" placeholder="e.g., Arriving at Main Bazar Kufri around 10:30 AM..."></textarea>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px;">
+              <button type="submit" class="btn-primary-gold" style="flex: 1; min-width: 210px;">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Book via WhatsApp (8219428711)</span>
+              </button>
+              <a href="tel:+918219428711" class="btn-primary-pine">
+                <i class="fa-solid fa-phone"></i>
+                <span>Call +91 8219428711</span>
+              </a>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Card: Official Contact & Interactive Map -->
+        <div class="surface-card" style="justify-content: space-between;">
+          <div>
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 18px;">
+              <h3 class="card-heading" style="margin-bottom: 0;">Location &amp; Contact</h3>
+              <span style="background: #DCFCE7; color: #166534; font-size: 12.5px; font-weight: 700; padding: 5px 12px; border-radius: 999px;">
+                <i class="fa-solid fa-circle" style="font-size: 8px; vertical-align: middle;"></i> Open 24 Hours
+              </span>
+            </div>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <strong style="display: block; font-size: 13.5px; color: var(--text-muted);">Boarding Base Address</strong>
+                  <span>Main Bazar, Kufri, Himachal Pradesh 171012, India</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <strong style="display: block; font-size: 13.5px; color: var(--text-muted);">24/7 Helpline &amp; Dispatch</strong>
+                  <a href="tel:+918219428711" style="font-weight: 700; color: var(--pine-dark); text-decoration: underline;">+91 8219428711</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" style="background: #DCFCE7; color: #16A34A;"><i class="fa-brands fa-whatsapp"></i></span>
+                <div>
+                  <strong style="display: block; font-size: 13.5px; color: var(--text-muted);">WhatsApp Instant Booking</strong>
+                  <a href="https://wa.me/918219428711" target="_blank" rel="noopener" style="font-weight: 700; color: var(--pine-dark); text-decoration: underline;">+91 8219428711</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" style="background: #DCFCE7; color: #16A34A;"><i class="fa-brands fa-whatsapp"></i></span>
+                <div>
+                  <strong style="display: block; font-size: 13.5px; color: var(--text-muted);">WhatsApp Instant Booking</strong>
+                  <a href="https://wa.me/00000000" target="_blank" rel="noopener" style="font-weight: 700; color: var(--pine-dark); text-decoration: underline;">00000000</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                <div>
+                  <strong style="display: block; font-size: 13.5px; color: var(--text-muted);">Official Email</strong>
+                  <a href="mailto:khorseride@gmail.com" style="font-weight: 600; color: var(--pine-dark); text-decoration: none;">khorseride@gmail.com</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Embedded Google Map for Main Bazar, Kufri, Himachal Pradesh 171012 -->
+          <div class="map-frame">
+            <iframe
+              title="Kufri Horse Ride Location - Main Bazar, Kufri, Himachal Pradesh 171012"
+              src="https://maps.google.com/maps?q=Main%20Bazar%2C%20Kufri%2C%20Himachal%20Pradesh%20171012&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style="border: 0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. CLEAN FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="site-container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+            <span class="brand-badge">
+              <i class="fa-solid fa-horse-head"></i>
+            </span>
+            <span class="brand-title">Kufri Horse Ride</span>
+          </div>
+          <p style="font-size: 14px; line-height: 1.65; max-width: 380px; margin-bottom: 0;">
+            Authentic guided mountain horse rides, family &amp; kids pony expeditions, and 4x4 jeep tours from Main Bazar, Kufri to Mahasu Peak (2,720m). Honest fares, open 24 hours.
+          </p>
+        </div>
+
+        <div>
+          <h4 style="color: #FCD34D; font-size: 15px; font-weight: 700; margin: 0 0 14px 0;">Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#experience">Ride Experience</a></li>
+            <li><a href="#packages">Packages &amp; Tariff</a></li>
+            <li><a href="#gallery">Trail Photo Gallery</a></li>
+            <li><a href="#safety">Safety &amp; Route Guide</a></li>
+            <li><a href="#reviews">Verified Reviews</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="color: #FCD34D; font-size: 15px; font-weight: 700; margin: 0 0 14px 0;">Direct Dispatch Desk</h4>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-location-dot" style="color: #FCD34D; margin-right: 8px;"></i> Main Bazar, Kufri, HP 171012</li>
+            <li><i class="fa-solid fa-phone" style="color: #FCD34D; margin-right: 8px;"></i> Call / WhatsApp: <a href="tel:+918219428711" style="color: #FCD34D; font-weight: 700;">+91 8219428711</a></li>
+            <li><i class="fa-solid fa-envelope" style="color: #FCD34D; margin-right: 8px;"></i> <a href="mailto:khorseride@gmail.com">khorseride@gmail.com</a></li>
+            <li><i class="fa-solid fa-clock" style="color: #FCD34D; margin-right: 8px;"></i> Open 24 Hours (Mon – Sun)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px; text-align: center; font-size: 13px; color: rgba(255,255,255,0.65);">
+        &copy; 2026 Kufri Horse Ride • Main Bazar, Kufri, Himachal Pradesh 171012 • Helpline: +91 8219428711
+      </div>
+    </div>
   </footer>
-  <footer class="w3-container w3-center  w3-margin-bottom w3-white" >  
-    <p class="w3-small w3-margin-bottom">Copyright © <a href="https://kufri-horse-ride.github.io" target="_blank">Kufri Horse Ride</a></p>
-  </footer>
 
+  <!-- ========================================================================
+       10. MOBILE BOTTOM STICKY BAR (ONE-TAP CALL & BOOK)
+       ======================================================================== -->
+  <div class="mobile-bottom-bar w3-hide-large">
+    <div class="mobile-bottom-grid">
+      <a href="tel:+918219428711" class="btn-secondary-light" style="min-height: 46px; padding: 10px 12px; font-size: 14px; border-color: #FCD34D;">
+        <i class="fa-solid fa-phone" style="color: #FCD34D;"></i>
+        <span>Call 8219428711</span>
+      </a>
+      <a href="#booking-section" class="btn-primary-gold" style="min-height: 46px; padding: 10px 12px; font-size: 14px;">
+        <i class="fa-solid fa-calendar-check"></i>
+        <span>Book Now</span>
+      </a>
+    </div>
+  </div>
 
+  <!-- ========================================================================
+       11. W3.CSS PHOTO LIGHTBOX MODAL
+       ======================================================================== -->
+  <div id="photoLightbox" class="w3-modal" style="z-index: 2000; background: rgba(15, 23, 42, 0.92); padding: 16px;" onclick="if(event.target === this) closePhotoLightbox()">
+    <div class="w3-modal-content w3-animate-zoom" style="max-width: 840px; border-radius: 16px; background: var(--pine-deeper); border: 1.5px solid var(--gold-warm); overflow: hidden;">
+      <div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; border-bottom: 1px solid rgba(255,255,255,0.12);">
+        <span style="color: #FCD34D; font-size: 12.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;">Kufri Horse Ride • Trail View</span>
+        <button type="button" onclick="closePhotoLightbox()" style="background: none; border: none; color: #FFFFFF; font-size: 24px; cursor: pointer; min-width: 40px; min-height: 40px;" aria-label="Close Lightbox">&times;</button>
+      </div>
+      <div style="background: #000000;">
+        <img id="lbImage" src="" alt="Enlarged trail view" style="max-height: 62vh; width: auto; max-width: 100%; margin: 0 auto;">
+      </div>
+      <div style="padding: 16px 20px;">
+        <h3 id="lbTitle" style="color: #FFFFFF; font-size: 18px; font-weight: 700; margin: 0 0 4px 0;"></h3>
+        <p id="lbDesc" style="color: rgba(255,255,255,0.85); font-size: 14px; margin: 0;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       12. W3.CSS BOOKING CONFIRMATION MODAL
+       ======================================================================== -->
+  <div id="reservationModal" class="w3-modal" style="z-index: 2100; background: rgba(15, 23, 42, 0.88); padding: 16px;" onclick="if(event.target === this) closeReservationModal()">
+    <div class="w3-modal-content w3-animate-top" style="max-width: 500px; border-radius: 16px; background: #FFFFFF; border: 2px solid var(--gold-warm); padding: 24px;">
+      <div style="text-align: center; margin-bottom: 16px;">
+        <div class="card-icon-box" style="margin: 0 auto 12px auto; background: var(--gold-warm); color: #FFFFFF;">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3 class="card-heading" style="margin-bottom: 6px;">Reservation Ready to Dispatch!</h3>
+        <p class="card-body-text">
+          Thank you, <strong id="confirmGuestName">Guest</strong>. Tap below to send your ride summary directly to our Main Bazar Kufri counter.
+        </p>
+      </div>
+
+      <div id="confirmDetailsBox" style="background: var(--gold-tint); border: 1px solid #FDE68A; border-radius: 12px; padding: 14px 16px; font-size: 14px; color: var(--pine-dark); line-height: 1.6; margin-bottom: 18px;"></div>
+
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <a id="confirmWhatsAppLink" href="https://wa.me/918219428711" target="_blank" rel="noopener" class="btn-whatsapp" style="width: 100%;">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>Send on WhatsApp (+91 8219428711)</span>
+        </a>
+        <a href="tel:+918219428711" class="btn-primary-pine" style="width: 100%;">
+          <i class="fa-solid fa-phone"></i>
+          <span>Call Counter Directly (+91 8219428711)</span>
+        </a>
+        <button type="button" onclick="closeReservationModal()" style="min-height: 44px; border: 1px solid var(--border-subtle); background: var(--snow-surface); border-radius: 10px; font-weight: 600; color: var(--text-muted); cursor: pointer;">
+          Close Window
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       13. INTERACTIVE JAVASCRIPT
+       ======================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const dateField = document.getElementById('rideDate');
+      if (dateField) {
+        const today = new Date().toISOString().split('T')[0];
+        dateField.value = today;
+        dateField.min = today;
+      }
+      calculateFare();
+    });
+
+    function toggleMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const icon = document.getElementById('navToggleIcon');
+      const btn = document.getElementById('navToggleBtn');
+      const isHidden = drawer.classList.contains('w3-hide');
+
+      if (isHidden) {
+        drawer.classList.remove('w3-hide');
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        closeMobileNav();
+      }
+    }
+
+    function closeMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const icon = document.getElementById('navToggleIcon');
+      const btn = document.getElementById('navToggleBtn');
+      drawer.classList.add('w3-hide');
+      icon.classList.remove('fa-xmark');
+      icon.classList.add('fa-bars');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+
+    function calculateFare() {
+      const horses = Math.max(0, parseInt(document.getElementById('estHorses').value, 10) || 0);
+      const ponies = Math.max(0, parseInt(document.getElementById('estPonies').value, 10) || 0);
+      const jeeps = Math.max(0, parseInt(document.getElementById('estJeeps').value, 10) || 0);
+
+      const totalRiders = horses + ponies + jeeps;
+      const totalAmount = (horses * 500) + (ponies * 500) + (jeeps * 1000);
+
+      document.getElementById('estRiderCount').textContent = totalRiders;
+      document.getElementById('estTotalFare').textContent = totalAmount.toLocaleString('en-IN');
+    }
+
+    function transferEstimateToForm() {
+      const horses = Math.max(0, parseInt(document.getElementById('estHorses').value, 10) || 0);
+      const ponies = Math.max(0, parseInt(document.getElementById('estPonies').value, 10) || 0);
+      const jeeps = Math.max(0, parseInt(document.getElementById('estJeeps').value, 10) || 0);
+      const totalRiders = Math.max(1, horses + ponies + jeeps);
+
+      document.getElementById('riderCount').value = totalRiders;
+      const selectEl = document.getElementById('ridePackage');
+      const notesEl = document.getElementById('rideNotes');
+
+      if (horses > 0 && ponies === 0 && jeeps === 0) {
+        selectEl.value = 'Standard Horse Ride (₹500/person)';
+      } else if (ponies > 0 && horses === 0 && jeeps === 0) {
+        selectEl.value = 'Family & Kids Pony Ride (₹500/person)';
+      } else if (jeeps > 0 && horses === 0 && ponies === 0) {
+        selectEl.value = '4x4 SUV / Jeep Ride (₹1,000/person)';
+      } else {
+        selectEl.value = 'Mixed Group (Horses + Kids Ponies / Jeep)';
+      }
+
+      notesEl.value = `Group Breakdown: ${horses} Horse(s), ${ponies} Kids Pony(s), ${jeeps} 4x4 Jeep seat(s).`;
+      document.getElementById('booking-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function choosePackage(packageLabel) {
+      document.getElementById('ridePackage').value = packageLabel;
+      document.getElementById('booking-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openPhotoLightbox(cardEl) {
+      const img = cardEl.querySelector('img');
+      document.getElementById('lbImage').src = img.src;
+      document.getElementById('lbTitle').textContent = img.getAttribute('data-title') || img.alt;
+      document.getElementById('lbDesc').textContent = img.getAttribute('data-desc') || '';
+      document.getElementById('photoLightbox').style.display = 'block';
+    }
+
+    function closePhotoLightbox() {
+      document.getElementById('photoLightbox').style.display = 'none';
+    }
+
+    function toggleSafetyPanel(panelId, btnEl) {
+      const panel = document.getElementById(panelId);
+      const arrow = btnEl.querySelector('.panel-arrow');
+      const isHidden = panel.classList.contains('w3-hide');
+
+      if (isHidden) {
+        panel.classList.remove('w3-hide');
+        arrow.style.transform = 'rotate(180deg)';
+      } else {
+        panel.classList.add('w3-hide');
+        arrow.style.transform = 'rotate(0deg)';
+      }
+    }
+
+    function submitReservation(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('riderName').value.trim();
+      const phone = document.getElementById('riderPhone').value.trim();
+      const date = document.getElementById('rideDate').value;
+      const count = document.getElementById('riderCount').value;
+      const pkg = document.getElementById('ridePackage').value;
+      const notes = document.getElementById('rideNotes').value.trim();
+
+      document.getElementById('confirmGuestName').textContent = name;
+      document.getElementById('confirmDetailsBox').innerHTML = `
+        <div><strong>Guest:</strong> ${name} (${phone})</div>
+        <div><strong>Date &amp; Riders:</strong> ${date} • ${count} Rider(s)</div>
+        <div><strong>Package:</strong> ${pkg}</div>
+        ${notes ? `<div><strong>Notes:</strong> ${notes}</div>` : ''}
+        <div><strong>Boarding Point:</strong> Main Bazar, Kufri (171012) • Call: +91 8219428711</div>
+      `;
+
+      const message = `Hello Kufri Horse Ride,%0A*New Ride Reservation*%0A• Name: ${encodeURIComponent(name)}%0A• Phone: ${encodeURIComponent(phone)}%0A• Date: ${encodeURIComponent(date)}%0A• Riders: ${encodeURIComponent(count)}%0A• Package: ${encodeURIComponent(pkg)}${notes ? `%0A• Notes: ${encodeURIComponent(notes)}` : ''}`;
+      document.getElementById('confirmWhatsAppLink').href = `https://wa.me/918219428711?text=${message}`;
+
+      document.getElementById('reservationModal').style.display = 'block';
+    }
+
+    function closeReservationModal() {
+      document.getElementById('reservationModal').style.display = 'none';
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closePhotoLightbox();
+        closeReservationModal();
+      }
+    });
+  </script>
 </body>
-
 </html>
